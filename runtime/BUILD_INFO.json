@@ -1,0 +1,24 @@
+{
+  "win-x64": {
+    "artifact": "win-x64/media_runtime.dll",
+    "abiVersion": 1,
+    "artifactVersion": "1.0.0",
+    "sourceCommit": "a60466c",
+    "compiler": "Clang via zig.exe",
+    "compilerVersion": "22.1.8",
+    "buildType": "Release",
+    "sourceDirectory": "components/media-runtime",
+    "sha256": "4f1cb96ac48ff7647cc7120b7d765ac41ff47b603cc6682b2d38708b00a22a77"
+  },
+  "linux-x64": {
+    "artifact": "linux-x64/libmedia_runtime.so",
+    "abiVersion": 1,
+    "artifactVersion": "1.0.0",
+    "sourceCommit": "a60466c",
+    "compiler": "GNU via c++",
+    "compilerVersion": "15.2.0",
+    "buildType": "Release",
+    "sourceDirectory": "components/media-runtime",
+    "sha256": "2f79f86c1aff6e740e67cb871944cf4adf675aa8c513634a73c41af0247ac79b"
+  }
+}

@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+TestResults/
+runtime-build/
+sample-data/origin/large-sample.bin
+sample-data/origin/generated-*.bin
+cmake-build-*/
+*.obj
+*.o

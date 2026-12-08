@@ -1,0 +1,8 @@
+{
+  "abiVersion": 1,
+  "library": "media_runtime",
+  "platforms": {
+    "win-x64": "win-x64/media_runtime.dll",
+    "linux-x64": "linux-x64/libmedia_runtime.so"
+  }
+}
